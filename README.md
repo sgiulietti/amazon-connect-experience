@@ -271,9 +271,9 @@ Revisar los precios de Amazon Connect (cobra por uso del canal), Lex V2, S3 y Cl
 .
 ├── README.md
 ├── docs/
-│   └── images/
-│       ├── arquitectura.png
-│       └── arquitectura.svg
+   └── images/
+       ├── arquitectura.png
+       └── arquitectura.svg
 ```
 
 ## Mejoras futuras
