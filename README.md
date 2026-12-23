@@ -19,7 +19,7 @@ Este repositorio documenta **mi experiencia práctica** a lo largo del trayecto 
 11. [Seguridad: qué no subir al repositorio](#seguridad-qué-no-subir-al-repositorio)
 12. [Estructura del repositorio](#estructura-del-repositorio)
 13. [Mejoras futuras](#mejoras-futuras)
-14. [Créditos](#créditos)
+15. [Créditos](#créditos)
 
 ## Qué hace la solución
 
@@ -30,6 +30,11 @@ Este repositorio documenta **mi experiencia práctica** a lo largo del trayecto 
 5. Inscripciones y Cursos y capacitaciones abren un **segundo nivel** con dos opciones cada uno. Las demás áreas van directo a un agente.
 6. Si el bot no entiende, el flujo vuelve a preguntar mostrando las opciones disponibles, con un máximo de **dos intentos**. Si el cliente no responde en **un minuto**, el chat se cierra con un mensaje.
 7. Cuando corresponde, el chat transfiere a una cola y lo atiende un agente desde el panel CCP.
+
+## Demo
+
+[![Demo de la solución funcionando](https://img.youtube.com/vi/2aSM9VqU410/maxresdefault.jpg)](https://www.youtube.com/watch?v=2aSM9VqU410)
+
 
 ## Arquitectura
 
