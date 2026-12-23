@@ -33,7 +33,7 @@ Este repositorio documenta **mi experiencia práctica** a lo largo del trayecto 
 
 ## Demo
 
-[![Demo de la solución funcionando](https://img.youtube.com/vi/2aSM9VqU410/maxresdefault.jpg)](https://www.youtube.com/watch?v=2aSM9VqU410)
+[![Demo de la solución funcionando](https://img.youtube.com/vi/2aSM9VqU410/hqdefault.jpg)](https://www.youtube.com/watch?v=2aSM9VqU410)
 
 
 ## Arquitectura
